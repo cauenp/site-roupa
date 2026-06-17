@@ -1,0 +1,648 @@
+/* =====================================================
+   ARENA JERSEYS
+   STYLE.CSS PREMIUM
+   Inspirado em Nike / Adidas
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+    --black:#111111;
+    --dark:#1a1a1a;
+    --white:#ffffff;
+    --gray:#757575;
+    --light:#f5f5f5;
+    --border:#e5e5e5;
+    --green:#00a651;
+    --red:#e63946;
+    --shadow:0 5px 20px rgba(0,0,0,.08);
+    --transition:.3s ease;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--white);
+    color:var(--black);
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+/* ===========================
+HEADER
+=========================== */
+
+.header{
+    position:sticky;
+    top:0;
+    z-index:999;
+
+    height:80px;
+
+    background:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 50px;
+
+    border-bottom:1px solid var(--border);
+}
+
+.logo{
+    font-size:1.7rem;
+    font-weight:800;
+    cursor:pointer;
+}
+
+.header nav ul{
+    display:flex;
+    gap:30px;
+}
+
+.header nav ul li a{
+    font-weight:500;
+    transition:var(--transition);
+}
+
+.header nav ul li a:hover{
+    color:var(--gray);
+}
+
+.header-actions{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.header-actions input{
+    width:250px;
+    height:42px;
+
+    border:none;
+    outline:none;
+
+    background:#f3f3f3;
+
+    border-radius:30px;
+
+    padding:0 20px;
+}
+
+.header-actions button{
+    width:42px;
+    height:42px;
+
+    border:none;
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:#f3f3f3;
+
+    transition:var(--transition);
+}
+
+.header-actions button:hover{
+    background:#e5e5e5;
+}
+
+#cartCount{
+    font-size:.8rem;
+    font-weight:700;
+}
+
+/* ===========================
+TOP BAR
+=========================== */
+
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px 50px;
+}
+
+.top-bar h2{
+    font-size:2rem;
+}
+
+.top-bar h2 span{
+    color:var(--gray);
+    font-size:1rem;
+}
+
+.top-actions{
+    display:flex;
+    gap:15px;
+}
+
+.top-actions button,
+.top-actions select{
+
+    padding:12px 18px;
+
+    border:1px solid var(--border);
+    background:white;
+
+    border-radius:30px;
+
+    cursor:pointer;
+}
+
+/* ===========================
+CATALOG
+=========================== */
+
+.catalog{
+    display:flex;
+    gap:40px;
+
+    padding:0 50px 50px;
+}
+
+/* ===========================
+SIDEBAR
+=========================== */
+
+.filters{
+    width:260px;
+    min-width:260px;
+
+    border-right:1px solid var(--border);
+
+    padding-right:30px;
+}
+
+.filters h3{
+    margin-bottom:25px;
+    font-size:1.4rem;
+}
+
+.filter-group{
+    margin-bottom:30px;
+}
+
+.filter-group h4{
+    margin-bottom:15px;
+    font-size:1rem;
+}
+
+.filter-group label{
+    display:block;
+
+    margin-bottom:12px;
+
+    cursor:pointer;
+
+    color:#444;
+}
+
+.filter-group input{
+    margin-right:10px;
+}
+
+/* ===========================
+PRODUCTS
+=========================== */
+
+.products{
+    flex:1;
+}
+
+.products-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fill,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+/* ===========================
+CARD
+=========================== */
+
+.product-card{
+
+    transition:var(--transition);
+
+    cursor:pointer;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-image{
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:14px;
+
+    background:#f5f5f5;
+}
+
+.product-image img{
+
+    height:340px;
+
+    object-fit:cover;
+
+    transition:.4s;
+}
+
+.product-card:hover img{
+    transform:scale(1.05);
+}
+
+.favorite{
+
+    position:absolute;
+
+    top:15px;
+    right:15px;
+
+    width:40px;
+    height:40px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+    cursor:pointer;
+}
+
+.product-info{
+    padding-top:15px;
+}
+
+.custom{
+    color:var(--green);
+
+    font-size:.9rem;
+    font-weight:600;
+}
+
+.product-info h3{
+
+    margin-top:5px;
+
+    font-size:1rem;
+}
+
+.product-info p{
+
+    color:var(--gray);
+
+    margin:8px 0;
+}
+
+.product-info strong{
+
+    display:block;
+
+    margin-bottom:15px;
+
+    font-size:1.1rem;
+}
+
+.buy-btn{
+
+    width:100%;
+
+    height:48px;
+
+    border:none;
+
+    background:black;
+    color:white;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:var(--transition);
+}
+
+.buy-btn:hover{
+    background:#333;
+}
+
+/* ===========================
+CARRINHO
+=========================== */
+
+.cart-sidebar{
+
+    position:fixed;
+
+    top:0;
+    right:-420px;
+
+    width:400px;
+    height:100vh;
+
+    background:white;
+
+    box-shadow:-5px 0 25px rgba(0,0,0,.15);
+
+    z-index:2000;
+
+    transition:.4s;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.cart-sidebar.active{
+    right:0;
+}
+
+.cart-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px;
+
+    border-bottom:1px solid var(--border);
+}
+
+.cart-header h3{
+    font-size:1.3rem;
+}
+
+.cart-header button{
+
+    border:none;
+
+    background:none;
+
+    font-size:1.3rem;
+
+    cursor:pointer;
+}
+
+#cartItems{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:20px;
+}
+
+#cartItems li{
+
+    padding:15px 0;
+
+    border-bottom:1px solid var(--border);
+}
+
+.cart-footer{
+
+    padding:25px;
+
+    border-top:1px solid var(--border);
+}
+
+.cart-footer button{
+
+    width:100%;
+
+    margin-top:15px;
+
+    height:50px;
+
+    border:none;
+
+    background:black;
+    color:white;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+}
+
+/* ===========================
+BANNERS
+=========================== */
+
+.banner{
+
+    margin:30px 50px;
+
+    height:500px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.banner img{
+    height:100%;
+    object-fit:cover;
+}
+
+.banner-content{
+
+    position:absolute;
+
+    left:60px;
+    bottom:60px;
+
+    color:white;
+}
+
+.banner-content h1{
+    font-size:4rem;
+}
+
+.banner-content p{
+    margin:15px 0;
+}
+
+.banner-content button{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-weight:700;
+}
+
+/* ===========================
+SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#bbb;
+    border-radius:20px;
+}
+
+/* ===========================
+ANIMAÇÕES
+=========================== */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.product-card{
+    animation:fadeUp .6s ease;
+}
+
+/* ===========================
+TABLET
+=========================== */
+
+@media(max-width:1100px){
+
+    .catalog{
+        flex-direction:column;
+    }
+
+    .filters{
+
+        width:100%;
+        min-width:100%;
+
+        border-right:none;
+
+        border-bottom:1px solid var(--border);
+
+        padding-bottom:25px;
+    }
+
+}
+
+/* ===========================
+MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .header{
+
+        padding:15px;
+
+        height:auto;
+
+        flex-direction:column;
+
+        gap:15px;
+    }
+
+    .header nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .header-actions{
+        width:100%;
+    }
+
+    .header-actions input{
+        flex:1;
+    }
+
+    .top-bar{
+
+        padding:20px;
+
+        flex-direction:column;
+
+        gap:20px;
+
+        align-items:flex-start;
+    }
+
+    .catalog{
+        padding:20px;
+    }
+
+    .products-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .product-image img{
+        height:250px;
+    }
+
+    .cart-sidebar{
+        width:100%;
+    }
+
+}
+
+/* ===========================
+CELULARES PEQUENOS
+=========================== */
+
+@media(max-width:500px){
+
+    .products-grid{
+        grid-template-columns:1fr;
+    }
+
+    .top-bar h2{
+        font-size:1.4rem;
+    }
+
+    .logo{
+        font-size:1.3rem;
+    }
+
+}

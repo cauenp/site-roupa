@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+```
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arena Jerseys</title>
+
+<link rel="stylesheet" href="style2.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+```
+
+</head>
+
+<body>
+
+```
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        ⚽ Arena Jerseys
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Brasileirão</a></li>
+            <li><a href="#">Europa</a></li>
+            <li><a href="#">Seleções</a></li>
+            <li><a href="#">Promoções</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="header-actions">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Buscar camisa..."
+        >
+
+        <button>
+            ❤️
+        </button>
+
+        <button id="cartBtn">
+            🛒
+            <span id="cartCount">0</span>
+        </button>
+
+    </div>
+
+</header>
+
+<!-- TOP BAR -->
+
+<section class="top-bar">
+
+    <h2>
+        Camisas de Futebol
+        <span>(120 Produtos)</span>
+    </h2>
+
+    <div class="top-actions">
+
+        <button>
+            Compartilhar
+        </button>
+
+        <select id="sortSelect">
+
+            <option value="default">
+                Ordenar por
+            </option>
+
+            <option value="name">
+                Nome
+            </option>
+
+            <option value="low">
+                Menor preço
+            </option>
+
+            <option value="high">
+                Maior preço
+            </option>
+
+        </select>
+
+    </div>
+
+</section>
+
+<!-- CONTAINER -->
+
+<main class="catalog">
+
+    <!-- SIDEBAR -->
+
+    <aside class="filters">
+
+        <h3>Filtros</h3>
+
+        <div class="filter-group">
+
+            <h4>Competições</h4>
+
+            <label>
+                <input type="checkbox">
+                Brasileirão
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Premier League
+            </label>
+
+            <label>
+                <input type="checkbox">
+                La Liga
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Champions League
+            </label>
+
+        </div>
+
+        <div class="filter-group">
+
+            <h4>Seleções</h4>
+
+            <label><input type="checkbox"> Brasil</label>
+            <label><input type="checkbox"> Argentina</label>
+            <label><input type="checkbox"> França</label>
+            <label><input type="checkbox"> Alemanha</label>
+            <label><input type="checkbox"> Portugal</label>
+
+        </div>
+
+        <div class="filter-group">
+
+            <h4>Times Brasileiros</h4>
+
+            <label><input type="checkbox"> Santos</label>
+            <label><input type="checkbox"> Flamengo</label>
+            <label><input type="checkbox"> Palmeiras</label>
+            <label><input type="checkbox"> Corinthians</label>
+            <label><input type="checkbox"> São Paulo</label>
+
+        </div>
+
+        <div class="filter-group">
+
+            <h4>Times Europeus</h4>
+
+            <label><input type="checkbox"> Real Madrid</label>
+            <label><input type="checkbox"> Barcelona</label>
+            <label><input type="checkbox"> Manchester City</label>
+            <label><input type="checkbox"> Liverpool</label>
+            <label><input type="checkbox"> PSG</label>
+
+        </div>
+
+    </aside>
+
+    <!-- PRODUTOS -->
+
+    <section class="products">
+
+        <div class="products-grid" id="productsGrid">
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=600" alt="">
+
+                    <button class="favorite">
+                        ❤️
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="custom">
+                        Personalize
+                    </span>
+
+                    <h3>
+                        Camisa Santos 2026
+                    </h3>
+
+                    <p>
+                        Brasileirão
+                    </p>
+
+                    <strong>
+                        R$ 249,90
+                    </strong>
+
+                    <button class="buy-btn">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600" alt="">
+
+                    <button class="favorite">
+                        ❤️
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="custom">
+                        Personalize
+                    </span>
+
+                    <h3>
+                        Camisa Real Madrid
+                    </h3>
+
+                    <p>
+                        La Liga
+                    </p>
+
+                    <strong>
+                        R$ 399,90
+                    </strong>
+
+                    <button class="buy-btn">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img src="https://images.unsplash.com/photo-1552667466-07770ae110d0?w=600" alt="">
+
+                    <button class="favorite">
+                        ❤️
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="custom">
+                        Personalize
+                    </span>
+
+                    <h3>
+                        Camisa Brasil 2026
+                    </h3>
+
+                    <p>
+                        Seleção Brasileira
+                    </p>
+
+                    <strong>
+                        R$ 449,90
+                    </strong>
+
+                    <button class="buy-btn">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- CARRINHO -->
+
+<div class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h3>Seu Carrinho</h3>
+
+        <button id="closeCart">
+            ✖
+        </button>
+
+    </div>
+
+    <ul id="cartItems">
+    </ul>
+
+    <div class="cart-footer">
+
+        <h3>
+            Total:
+            R$ 0,00
+        </h3>
+
+        <button>
+            Finalizar Compra
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script2.js"></script>
+
+
+</body>
+
+</html>
